@@ -1,0 +1,1 @@
+Stamps are crafted by choosing a pattern in the Stamp Table. After this they get baked in the Kiln.
