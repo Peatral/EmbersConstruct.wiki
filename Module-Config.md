@@ -1,0 +1,1 @@
+The second config file is the modules file, this manages all integrations of this mod. This means you can enable/disable specific integrations, even the default Tinkers' Construct integration. Disabling an integration means its stamps get removed as well as some more specific stuff like for Soot the nugget stamp recipe for the kiln.
