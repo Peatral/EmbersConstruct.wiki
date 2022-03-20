@@ -1,1 +1,0 @@
-Every alloy that you can make in the alloy smelter (where the components are not more than 16mb) can also be made in the mixer centrifuge.
