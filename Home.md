@@ -7,10 +7,10 @@ This mod has a set of features:
 
 And stuff for modpack creators:
  * [The config](https://github.com/Peatral/EmbersConstruct/wiki/Config)
-    * [General](https://github.com/Peatral/EmbersConstruct/wiki/Config#General)
-    * [Embers Construct Recipe Settings](https://github.com/Peatral/EmbersConstruct/wiki/Config#ECRecipe)
-    * [Tinkers' Construct Recipe Settings](https://github.com/Peatral/EmbersConstruct/wiki/Config#TCRecipe)
- * [The module config](https://github.com/Peatral/EmbersConstruct/wiki/ModuleConfig)
- * [Craft Tweaker](https://github.com/Peatral/EmbersConstruct/wiki/CraftTweaker)
-    * [The Bloomery](https://github.com/Peatral/EmbersConstruct/wiki/CraftTweaker#Bloomery)
-    * [The Kiln](https://github.com/Peatral/EmbersConstruct/wiki/CraftTweaker#Kiln)
+    * [General](https://github.com/Peatral/EmbersConstruct/wiki/Config#general)
+    * [Embers Construct Recipe Settings](https://github.com/Peatral/EmbersConstruct/wiki/Config#embers-construct-recipe-settingss)
+    * [Tinkers' Construct Recipe Settings](https://github.com/Peatral/EmbersConstruct/wiki/Config#tinkers-construct-recipe-settings)
+ * [The module config](https://github.com/Peatral/EmbersConstruct/wiki/Module-Config)
+ * [Craft Tweaker](https://github.com/Peatral/EmbersConstruct/wiki/Craft-Tweaker)
+    * [The Bloomery](https://github.com/Peatral/EmbersConstruct/wiki/Craft-Tweaker#the-bloomery)
+    * [The Kiln](https://github.com/Peatral/EmbersConstruct/wiki/Craft-Tweaker#the-kiln)
