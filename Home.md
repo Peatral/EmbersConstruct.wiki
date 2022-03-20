@@ -1,6 +1,16 @@
-Welcome to the Embers' Construct wiki!
+This mod has a set of features:
+ * [Melting and Stamping recipe integration](https://github.com/Peatral/EmbersConstruct/wiki/MeltingAndStamping)
+    * [Bolt Crafting](https://github.com/Peatral/EmbersConstruct/wiki/MeltingAndStamping#BoltCrafting)
+ * [Tinker recipe removal](https://github.com/Peatral/EmbersConstruct/wiki/Melting)
+ * [The Kiln and stamps](https://github.com/Peatral/EmbersConstruct/wiki/Melting)
+ * [The Bloomery and wrought iron](https://github.com/Peatral/EmbersConstruct/wiki/Melting)
 
-* [Melting](https://github.com/Peatral/EmbersConstruct/wiki/Melting)
-* [Alloying](https://github.com/Peatral/EmbersConstruct/wiki/Alloying)
-* [Stamping](https://github.com/Peatral/EmbersConstruct/wiki/Stamping)
-  * [Stamps](https://github.com/Peatral/EmbersConstruct/wiki/Stamps)
+And stuff for modpack creators:
+ * [The config](https://github.com/Peatral/EmbersConstruct/wiki/Config)
+    * [General](https://github.com/Peatral/EmbersConstruct/wiki/Config#General)
+    * [Embers Construct Recipe Settings](https://github.com/Peatral/EmbersConstruct/wiki/Config#ECRecipe)
+    * [Tinkers' Construct Recipe Settings](https://github.com/Peatral/EmbersConstruct/wiki/Config#TCRecipe)
+ * [The module config](https://github.com/Peatral/EmbersConstruct/wiki/ModuleConfig)
+ * [Craft Tweaker](https://github.com/Peatral/EmbersConstruct/wiki/CraftTweaker)
+    * [The Bloomery](https://github.com/Peatral/EmbersConstruct/wiki/CraftTweaker#Bloomery)
+    * [The Kiln](https://github.com/Peatral/EmbersConstruct/wiki/CraftTweaker#Kiln)
