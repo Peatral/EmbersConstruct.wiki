@@ -3,7 +3,7 @@ This mod has a set of features:
     * [Bolt Crafting](https://github.com/Peatral/EmbersConstruct/wiki/Melting-and-Stamping-recipe-integration#bolt-crafting)
  * [Tinker recipe removal](https://github.com/Peatral/EmbersConstruct/wiki/Tinker-recipe-removal)
  * [The Kiln and stamps](https://github.com/Peatral/EmbersConstruct/wiki/The-Kiln-and-stamps)
- * [The Bloomery and wrought iron](https://github.com/Peatral/EmbersConstruct/wiki/Melting)
+ * [The Bloomery and wrought iron](https://github.com/Peatral/EmbersConstruct/wiki/The-Bloomery-and-wrought-iron)
 
 And stuff for modpack creators:
  * [The config](https://github.com/Peatral/EmbersConstruct/wiki/Config)
